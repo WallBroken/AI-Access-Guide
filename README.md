@@ -1,6 +1,6 @@
 # AI-Access-Guide
 中国大陆开发者与普通用户使用 Claude / ChatGPT / Gemini 的全路径指南（涵盖官方 API 接入、开源客户端配置与常见问题排查）
-SuperX(中国大陆直接访问：sxv.lat)
+请先安装SuperX便于Claude访问(中国大陆直接访问：sxv.lat)
 <div align="center">
 
 # 🚀 LLM-Access-Guide | 大语言模型全路径接入指南
